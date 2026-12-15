@@ -1,0 +1,8 @@
+{
+  "event_id": "e3",
+  "product": "instagram",
+  "user_id": "u2",
+  "event_type": "story_view",
+  "event_ts_ms": 1767225630000,
+  "device_type": "mobile"
+}

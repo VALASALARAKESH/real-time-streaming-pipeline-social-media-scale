@@ -1,0 +1,5 @@
+# Validation
+
+The local standard-library Python/SQLite simulator passed 12 unit tests: independent consumer cursors, duplicate event handling, conflicting identity quarantine, malformed JSON, optional field acceptance, atomic rollback, restart recovery, out-of-order session grouping, product scope, source identity conflict, invalid properties, and exact inactivity boundary.
+
+The simulator is single-process with a durable SQLite input log and per-consumer accepted records. It recomputes dashboard minute buckets, cumulative user event counts and session summaries from retained accepted events on demand. Sessions are provisional over the bounded input, not streaming watermark-finalized. It demonstrates cursor/output atomicity and independent progress, not Kafka broker transactions, Avro serialization, Flink checkpointing, distributed sink semantics, throughput or latency. Avro files are JSON syntax checked only. The Snowflake queries are templates and not executed. External deployment and benchmark tests remain outstanding.

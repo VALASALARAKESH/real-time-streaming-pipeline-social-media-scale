@@ -1,0 +1,62 @@
+{
+  "note": "Illustrative sizing only; not a broker deployment configuration",
+  "producer": {
+    "acks": "all",
+    "enable.idempotence": true
+  },
+  "broker_topic_defaults": {
+    "replication.factor": 3,
+    "min.insync.replicas": 2,
+    "cleanup.policy": "delete"
+  },
+  "topics": [
+    {
+      "name": "facebook-events",
+      "partitions": 1000,
+      "retention.ms": 604800000,
+      "key": "product-scoped user_id"
+    },
+    {
+      "name": "instagram-events",
+      "partitions": 1000,
+      "retention.ms": 604800000,
+      "key": "product-scoped user_id"
+    },
+    {
+      "name": "whatsapp-events",
+      "partitions": 1000,
+      "retention.ms": 604800000,
+      "key": "product-scoped user_id"
+    },
+    {
+      "name": "mobile-events",
+      "partitions": 500,
+      "retention.ms": 259200000,
+      "key": "product-scoped user_id"
+    },
+    {
+      "name": "web-events",
+      "partitions": 500,
+      "retention.ms": 259200000,
+      "key": "product-scoped user_id"
+    }
+  ],
+  "registry": {
+    "subject_strategy": "TopicNameStrategy (single shared envelope per topic)",
+    "compatibility": "FULL_TRANSITIVE"
+  },
+  "consumers": [
+    {
+      "group": "dashboard",
+      "target_freshness_seconds": 60
+    },
+    {
+      "group": "ml",
+      "target_freshness_seconds": 5
+    },
+    {
+      "group": "warehouse",
+      "target_freshness_seconds": 3600
+    }
+  ]
+}

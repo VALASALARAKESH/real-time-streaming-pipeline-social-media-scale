@@ -1,0 +1,13 @@
+{"event_id": "e1", "product": "facebook", "user_id": "u1", "event_type": "view", "event_ts_ms": 1767225600000}
+{"event_id": "e2", "product": "facebook", "user_id": "u1", "event_type": "like", "event_ts_ms": 1767225720000}
+{"event_id": "e3", "product": "instagram", "user_id": "u2", "event_type": "story_view", "event_ts_ms": 1767225630000, "device_type": "mobile"}
+{"event_id": "e4", "product": "whatsapp", "user_id": "u3", "event_type": "message_sent", "event_ts_ms": 1767225660000}
+{"event_id": "e5", "product": "facebook", "user_id": "u1", "event_type": "view", "event_ts_ms": 1767229600000}
+{"event_id": "e6", "product": "mobile", "user_id": "u4", "event_type": "app_open", "event_ts_ms": 1767225600000}
+{"event_id": "e7", "product": "web", "user_id": "u5", "event_type": "page_view", "event_ts_ms": 1767225670000}
+{"event_id": "e8", "product": "facebook", "user_id": "u1", "event_type": "click", "event_ts_ms": 1767227600000}
+{"event_id": "e9", "product": "facebook", "user_id": "u1", "event_type": "view", "event_ts_ms": 1767227500000}
+{"event_id": "e1", "product": "facebook", "user_id": "u1", "event_type": "view", "event_ts_ms": 1767225600000}
+{"event_id": "e2", "product": "facebook", "user_id": "u1", "event_type": "different", "event_ts_ms": 1767225720000}
+{"event_id": "invalid"}
+{malformed

@@ -1,0 +1,140 @@
+{
+  "lag_with_slow_warehouse": {
+    "dashboard": 0,
+    "warehouse": 11,
+    "ml": 0
+  },
+  "lag": {
+    "dashboard": 0,
+    "warehouse": 0,
+    "ml": 0
+  },
+  "accepted": {
+    "dashboard": 9,
+    "warehouse": 9,
+    "ml": 9
+  },
+  "rejected": {
+    "dashboard": 3,
+    "warehouse": 3,
+    "ml": 3
+  },
+  "dashboard": [
+    {
+      "product": "facebook",
+      "minute_ms": 1767225600000,
+      "count": 1
+    },
+    {
+      "product": "facebook",
+      "minute_ms": 1767225720000,
+      "count": 1
+    },
+    {
+      "product": "facebook",
+      "minute_ms": 1767227460000,
+      "count": 1
+    },
+    {
+      "product": "facebook",
+      "minute_ms": 1767227580000,
+      "count": 1
+    },
+    {
+      "product": "facebook",
+      "minute_ms": 1767229560000,
+      "count": 1
+    },
+    {
+      "product": "instagram",
+      "minute_ms": 1767225600000,
+      "count": 1
+    },
+    {
+      "product": "mobile",
+      "minute_ms": 1767225600000,
+      "count": 1
+    },
+    {
+      "product": "web",
+      "minute_ms": 1767225660000,
+      "count": 1
+    },
+    {
+      "product": "whatsapp",
+      "minute_ms": 1767225660000,
+      "count": 1
+    }
+  ],
+  "features": [
+    {
+      "product": "facebook",
+      "user_id": "u1",
+      "event_count": 5
+    },
+    {
+      "product": "instagram",
+      "user_id": "u2",
+      "event_count": 1
+    },
+    {
+      "product": "mobile",
+      "user_id": "u4",
+      "event_count": 1
+    },
+    {
+      "product": "web",
+      "user_id": "u5",
+      "event_count": 1
+    },
+    {
+      "product": "whatsapp",
+      "user_id": "u3",
+      "event_count": 1
+    }
+  ],
+  "sessions": [
+    {
+      "product": "facebook",
+      "user_id": "u1",
+      "start_ms": 1767225600000,
+      "last_ms": 1767227600000,
+      "events": 4
+    },
+    {
+      "product": "facebook",
+      "user_id": "u1",
+      "start_ms": 1767229600000,
+      "last_ms": 1767229600000,
+      "events": 1
+    },
+    {
+      "product": "instagram",
+      "user_id": "u2",
+      "start_ms": 1767225630000,
+      "last_ms": 1767225630000,
+      "events": 1
+    },
+    {
+      "product": "mobile",
+      "user_id": "u4",
+      "start_ms": 1767225600000,
+      "last_ms": 1767225600000,
+      "events": 1
+    },
+    {
+      "product": "web",
+      "user_id": "u5",
+      "start_ms": 1767225670000,
+      "last_ms": 1767225670000,
+      "events": 1
+    },
+    {
+      "product": "whatsapp",
+      "user_id": "u3",
+      "start_ms": 1767225660000,
+      "last_ms": 1767225660000,
+      "events": 1
+    }
+  ]
+}
